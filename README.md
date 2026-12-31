@@ -59,6 +59,10 @@ Steam 系列的**用户脚本发布仓库**（ScriptCat / Tampermonkey / GreasyF
 | [Steam 收藏夹管理器](steam-client-helper/steam-local-clients/steam-collection-manager/steam-collection-manager.user.js) | 1.0.1 | 官方收藏夹的读取与写入（需自建 Hub 服务） | [安装](steam-client-helper/steam-local-clients/steam-collection-manager/steam-collection-manager.user.js) |
 | [Steam 笔记管理器](steam-client-helper/steam-local-clients/steam-notes-manager/steam-notes-manager.user.js) | 1.0.1 | 游戏笔记的读取、检索与编辑（需自建 Hub 服务） | [安装](steam-client-helper/steam-local-clients/steam-notes-manager/steam-notes-manager.user.js) |
 | [Steam AI Agent 对话智能体](steam-ai-agent/steam-ai-agent.user.js) | 2.2.0 | 商店/社区侧边栏 AI 问答（自备模型 API Key） | [安装](steam-ai-agent/steam-ai-agent.user.js) |
+| [Steam 库存管理增强](better-see-inventory/better-see-inventory.user.js) | 1.2.2 | 延续SEE操作习惯，优化库存管理交互，物品聚合管理 | [安装](better-see-inventory/better-see-inventory.user.js) |
+| [Steam 市场挂单聚合与批量管理](steam-market-listings-group/steam-market-listings-group.user.js) | 3.2.9 | 增强 Steam 挂单详情与当前出售挂单页，支持聚合筛选、批量下架与重新上架 | [安装](steam-market-listings-group/steam-market-listings-group.user.js) |
+| [Steam 免费入库助手](steam-free-library/steam-free-library.user.js) | 3.0.0 | 同步社区或steamDB数据，批量领取免费游戏与相关应用 | [安装](steam-free-library/steam-free-library.user.js) |
+| [愿望单筛选与批量移除](steam-wishlist-helper/steam-wishlist-helper.user.js) | 1.0.1 | 为 Steam 愿望单添加关键词、添加日期区间筛选与批量移除 | [安装](steam-wishlist-helper/steam-wishlist-helper.user.js) |
 
 ### 其他游戏平台
 
