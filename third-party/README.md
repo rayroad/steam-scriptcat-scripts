@@ -6,8 +6,6 @@
 
 | 作者 | 脚本 | 版本 | 许可 | 来源 |
 |---|---|---|---|---|
-| RayRoad | [Steam Market Listings Group](steam-market-listings-group/) | 3.2.9 | MIT | Greasyfork 590179 / Keylol |
-| RayRoad | [Better_SEE_Inventory](Better_SEE_Inventory/) | 1.2.2 | MIT | ScriptCat 9905 |
 | beerlee (beerleexc) | [Steam Registerkey Enhancer](Steam-Registerkey-Enhancer/) | 1.1.3 | MIT | GitHub beerleexc/Steam-Registerkey-Enhancer |
 | Jerre Jiang | [Steam 游戏库标签筛选](steam-tag-filter/steam-tag-filter.js) | 1.3.0 | MIT | GitHub datou1996/steam-tag-filter |
 
